@@ -1,0 +1,9 @@
+venv/
+data/
+*.log
+*.pkl
+*.parquet
+*.csv
+*.zip
+__pycache__/
+.DS_Store
