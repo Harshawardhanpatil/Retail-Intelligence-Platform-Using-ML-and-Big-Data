@@ -63,3 +63,8 @@ retail-intelligence-platform/
 ## Model Files
 Trained models and preprocessors are stored on the cluster at `~/retail-intelligence-platform/data/`.
 See `models/README.md` for details.
+
+## Orchestration (Airflow Ready)
+For the demo, cron is used due to memory constraints on the 4 GB cluster.
+The platform is **Airflow‑ready** – see the `airflow/` folder for a complete
+production DAG and the migration explanation.
